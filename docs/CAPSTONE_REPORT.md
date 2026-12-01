@@ -2,8 +2,8 @@
 
 **University:** K.R. Mangalam University, Gurugram, Haryana  
 **Course:** Design & Analysis of Algorithms (`ETCCDA302`)  
-**Programme:** B.Tech CSE & Specializations  
-**Faculty Name:** Dr. Shweta Agarwal  
+**Programme:** B.Tech CSE CyberSecurity
+**Faculty Name:** Vishwanil Suman
 **Student Name:** Aman Saklani  
 **Roll No:** 2501410042  
 
@@ -229,9 +229,3 @@ All 11 test cases in `tests/test_courier_planner.py` passed (`Ran 11 tests in 0.
 
 ---
 
-## Phase 5: Viva & Demonstration Preparation Guide
-
-1. **Why Merge Sort?** Worst-case $O(n \log n)$ and stable, unlike Quick Sort ($O(n^2)$ worst case, unstable) and Insertion Sort ($O(n^2)$ average/worst).
-2. **Why 0/1 Knapsack DP instead of Fractional Greedy?** Parcels cannot be split in half. Greedy by value/weight can leave unused capacity or miss an exact-fit combination (e.g., in `sample_small.json`, selecting `P02+P06+P04` achieves `179` and `15/15 kg`, whereas greedy-by-density picks `P08+P04+P06+...` suboptimally).
-3. **Why Dijkstra over Bellman-Ford or Floyd-Warshall?** Road distances are non-negative, and we only need shortest paths among $k$ active stops rather than all $V^2$ pairs. Running Dijkstra $k$ times takes $O(k(V+E)\log V)$, faster than Floyd-Warshall's $O(V^3)$ on sparse road networks ($E \approx 2V \dots 3V$).
-4. **Why Nearest-Neighbor TSP + 2-Opt?** Exact TSP is NP-hard ($O(k!)$ brute force, $O(k^2 2^k)$ Held-Karp). Nearest-Neighbor runs in $O(k^2)$ and 2-Opt removes suboptimal crossings in sub-millisecond time.
