@@ -1,10 +1,8 @@
 # Mini-Courier Planner — DAA Capstone Project
 
-**Repository:** [https://github.com/Zenten068/DAA_Capstone](https://github.com/Zenten068/DAA_Capstone)  
 **Course:** Design & Analysis of Algorithms (`ETCCDA302`)  
-**Institution:** K.R. Mangalam University, Gurugram, Haryana  
-**Programme:** B.Tech CSE & Specializations  
-**Faculty:** Dr. Shweta Agarwal  
+**Programme:** B.Tech CSE CyberSecurity
+**Faculty:** Vishwanil Suman 
 **Student Name:** Aman Saklani  
 **Roll No:** 2501410042  
 
